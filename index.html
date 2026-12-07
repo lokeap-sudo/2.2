@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liikenneopettajana toimiminen (80 osp) – Oppimateriaalit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">LEAT · 2.2</span>
+        <div>
+          <h1>Liikenneopettajana toimiminen (80 osp)</h1>
+          <p>Liikenneopetusalan erikoisammattitutkinto · Oppimateriaalit ja tehtävänannot</p>
+        </div>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="Hae moduuleista tai tehtävistä..." aria-label="Hae sisällöistä">
+      </div>
+    </div>
+    <div class="road-line"></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>Moduulit</h2>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false">Valikko</button>
+      </div>
+      <nav id="moduleNav" aria-label="Moduulivalikko"></nav>
+    </aside>
+
+    <main class="content" id="mainContent">
+      <div id="viewContainer"></div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>Liikenneopetusalan erikoisammattitutkinto · Liikenneopettajana toimiminen (80 osp)</p>
+  </footer>
+
+  <script src="data/modules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
